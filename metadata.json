@@ -1,0 +1,5 @@
+{
+  "name": "Komal",
+  "description": "Komal: A real-time, voice-to-voice AI assistant with a sassy personality. Features Vision Studio for image editing, Code Mastery for elite generation, and system-wide voice shortcuts.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"]
+}
